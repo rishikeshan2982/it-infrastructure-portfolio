@@ -26,3 +26,5 @@ Set up and secure a small web server on Oracle Linux (Oracle Cloud), and documen
 - Connected to node1 and node2 from my laptop using names instead of IP addresses.
 - Set up SSH in both directions between node1 and node2, also by name.
 - **Check:** `ssh node2` from node1, and `ssh node1` from node2.
+
+On node1, root login is disabled in sshd_config (my change). Password login is disabled in sshd_config.d/50-cloud-init.conf. Only SSH keys work.
